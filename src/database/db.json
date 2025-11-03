@@ -1,0 +1,23 @@
+{
+  "tickets": [
+    {
+      "id": "0cb7db16-bf0d-47d9-a07c-6b6c95102415",
+      "equipament": "Computador",
+      "description": "Computador não liga",
+      "user_name": "Rodrigo",
+      "status": "closed",
+      "create_at": "2025-11-01T00:07:04.719Z",
+      "uptade_at": "2025-11-01T00:07:04.719Z"
+    },
+    {
+      "id": "66b7bb44-0ddd-4353-8e10-ac3a75077ae8",
+      "equipament": "Computador",
+      "description": "Computador fica reiniciando",
+      "user_name": "José",
+      "status": "closed",
+      "create_at": "2025-11-03T21:03:05.082Z",
+      "uptade_at": "2025-11-03T21:03:05.082Z",
+      "solution": "Trocamos a memória do computador que estava causando o problema"
+    }
+  ]
+}
